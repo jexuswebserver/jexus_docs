@@ -1,13 +1,10 @@
 {% extends "!layout.html" %}
 
-{% block extrahead %}
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8730896881590248"
-     crossorigin="anonymous"></script>
-{% endblock %}
+{# consent.js runs the scripts with data-consent only after the visitor accepts. #}
 
 {% block navigation %}
     {{ super() }}
-    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8730896881590248"
+    <script type="text/plain" data-consent async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8730896881590248"
     crossorigin="anonymous"></script>
 <!-- Menu Top -->
 <ins class="adsbygoogle"
@@ -16,7 +13,7 @@
     data-ad-slot="9117245417"
     data-ad-format="auto"
     data-full-width-responsive="true"></ins>
-<script>
+<script type="text/plain" data-consent>
     (adsbygoogle = window.adsbygoogle || []).push({});
 </script>
 {% endblock %}

@@ -382,3 +382,8 @@ feed_skip_regex = '(.)*index'
 feed_base_url = 'https://jserver.jexusmanager.com/en/latest'
 feed_description = 'Jexus Web Server Documentation'
 feed_author = 'Lex Li'
+
+def setup(app):
+    # Google ads load only after the visitor accepts.
+    app.add_css_file("consent.css")
+    app.add_js_file("consent.js")
